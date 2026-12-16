@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__DEMO_TOKEN__">
+<title>Meeting Agent · Action Lab</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+<header><a class="brand" href="/">M<span>↗</span> <b>Meeting Agent</b></a><span class="tag">LOCAL · SYNTHETIC · NO API CALLS</span></header>
+<section class="intro"><div class="eyebrow">ACTION LAB / ENGINEERING DAILY</div><h1>A conversation isn't<br>a database write.</h1><p>Follow one decision from a meeting turn to a confirmed update.<br>Consent, execution and evidence stay separate.</p></section>
+<nav aria-label="Failure scenario" id="scenarios">
+<button data-scenario="normal" aria-pressed="true">01 <b>Safe write</b></button>
+<button data-scenario="conflict" aria-pressed="false">02 <b>Concurrent edit</b></button>
+<button data-scenario="lost_receipt" aria-pressed="false">03 <b>Lost receipt</b></button>
+</nav>
+<div class="scenario-line"><p id="description"></p><button id="reset" class="quiet">↺ Reset scenario</button></div>
+<ol class="stages" aria-label="Action lifecycle"><li data-stage="proposal">Proposal</li><li data-stage="consent">Consent</li><li data-stage="delivery">Delivery</li><li data-stage="evidence">Evidence</li></ol>
+<div class="columns">
+<section class="panel conversation"><div class="panel-heading"><h2>In the meeting</h2><span>Alex · task owner</span></div><div id="timeline" aria-live="polite"></div>
+<div class="actions">
+<button data-action="propose" class="primary">Create proposal <span>→</span></button>
+<button data-action="approve" class="primary">Alex: approve this change <span>✓</span></button>
+<button data-action="cancel" class="quiet">Decline</button>
+<button data-action="dispatch" class="primary">Run queued worker <span>→</span></button>
+<button data-action="reconcile" class="primary">Reconcile existing receipt <span>→</span></button>
+<button data-action="replay" class="secondary">Replay the same consent</button>
+</div><p id="error" role="alert" hidden></p>
+</section>
+<aside>
+<section class="panel task"><div class="panel-heading"><h2>Task store</h2><span class="pill" id="version"></span></div><div class="eyebrow">RELEASE-NOTES · OWNER ALEX</div><h3 id="task-body"></h3><div id="proposal-box" hidden><span class="eyebrow">PROPOSED CHANGE</span><p id="proposal-body"></p></div><p class="footnote">A separate SQLite adapter. This is the actual local task state, not the assistant's claim.</p></section>
+<section class="panel receipt"><div class="panel-heading"><h2>Execution evidence</h2><span class="pill" id="state"></span></div><div class="metric"><strong id="writes">0</strong><span>writes in the adapter journal</span></div><p id="delivery-note"></p><div id="ack-box" hidden><div class="eyebrow">LATEST CONSENT ACKNOWLEDGMENT</div><pre id="ack"></pre></div><details><summary>Inspect current state</summary><pre id="raw"></pre></details></section>
+</aside>
+</div>
+<footer><b>Reference workflow, not a live voice client.</b> Transcript interpretation is scripted. No microphone, meeting connection, LLM or external task service is used. One shared local demo session.</footer>
+</main>
+</body></html>
