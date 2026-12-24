@@ -8,19 +8,15 @@ An interactive request hub for a synthetic CEO-assistant workflow: scoped contex
 
 Python · durable proposals · explicit consent · scoped memory · transactional outbox · bounded research council
 
-## Animated overview
+[![A voice request moves through specialists, approval and receipt recovery](docs/assets/hub-flow.gif)](docs/assets/hub-flow.gif)
+
+*Illustrated overview · 22.6 MB*
 
 **[Watch the animated overview](https://damnthatstrachatella.github.io/request-hub/hub-animation.html)** · [Download the standalone HTML](https://raw.githubusercontent.com/DamnThatStrachatella/request-hub/main/docs/hub-animation.html)
 
 No installation or credentials are needed. The downloaded HTML also works offline, without external requests.
 
 The animation is an illustrative system overview, not a recording or a performance benchmark. For executable routing, consent and receipt recovery, run the Python Request Hub below. Specialist answers there are offline fixtures; the coordinator, memory, consent, queue and SQLite writes actually run.
-
-![Request Hub: routing, consent and recovered execution receipt](docs/assets/hub-recovered.png)
-
-![Request Hub animated flow: routing, consent and recovered receipt](docs/assets/hub-flow.gif)
-
-The GIF (2,601,167 bytes, ~2.6 MB) is encoded from actual browser playback frames of the dashboard, cropped to the map, journal, controls and adapter evidence; rendering may vary across clients. The standalone HTML animation above is interactive and also works offline.
 
 [Interactive walkthrough and boundaries](docs/HUB-DEMO.md)
 

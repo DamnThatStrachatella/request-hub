@@ -59,4 +59,4 @@ Browser checks cover pause, single-step, node inspection, all three scenarios, a
 
 The standalone [HTML animation](hub-animation.html) is an illustrative overview, separate from the executable dashboard and its event journal. Download it and open it locally. It uses system fonts and makes no external requests. Animation timing is not a performance benchmark.
 
-The README also embeds `docs/assets/hub-flow.gif` (2,601,167 bytes), encoded from the actual UI playback frames, cropped to the map, journal, controls and adapter evidence. No model calls are needed.
+The README GIF illustrates the architecture. Use the dashboard for the executable replay.
